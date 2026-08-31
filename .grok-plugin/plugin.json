@@ -1,0 +1,23 @@
+{
+  "name": "sigmashake-guardrails",
+  "displayName": "SigmaShake Guardrails",
+  "version": "0.1.0",
+  "description": "SigmaShake Guardrails is the hosted control plane for Grok Bot and Cursor. It evaluates AI tool calls against SSG rules (ALLOW/DENY/ASK/FORCE/LOG/SHADOW) and provides honest-agent safeguards \u2014 integration-dependent guardrails, not a sandbox.",
+  "author": {
+    "name": "SigmaShake",
+    "url": "https://sigmashake.com"
+  },
+  "homepage": "https://docs.sigmashake.com/getting-started",
+  "repository": "https://github.com/sigmashakeinc/sigmashake-guardrails",
+  "license": "Proprietary",
+  "keywords": [
+    "grok",
+    "grok-bot",
+    "cursor",
+    "governance",
+    "ssg",
+    "guardrails"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sigmashake-guardrails": {
+      "type": "streamable-http",
+      "url": "https://mcp.sigmashake.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SSG_LICENSE_KEY}"
+      }
+    }
+  }
+}
